@@ -1,0 +1,6 @@
+.env
+.env.test
+dist
+node_modules
+./src/prisma/generated
+coverage
