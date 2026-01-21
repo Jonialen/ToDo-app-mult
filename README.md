@@ -335,3 +335,5 @@ mobile-app/
 - ✅ Validación de inputs en backend y frontend
 - ✅ Almacenamiento seguro en móvil (SecureStore/localStorage)
 - ✅ Variables de entorno para secretos
+
+## Link para ver el proyecto
